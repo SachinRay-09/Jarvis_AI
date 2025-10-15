@@ -1,0 +1,15 @@
+{
+    "voice_enabled": true,
+    "auto_listen": false,
+    "browser_path": "",
+    "search_paths": [
+        "D:\\"
+    ],
+    "favorite_websites": {
+        "cursor": "https://cursor.sh",
+        "claude": "https://claude.ai",
+        "github": "https://github.com",
+        "stackoverflow": "https://stackoverflow.com",
+        "youtube": "https://youtube.com"
+    }
+}
